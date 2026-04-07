@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- font google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+   
+    <!-- link css -->
+    <link rel="stylesheet" href="css/style.css">
+    <title>pengaturan digital</title>
+</head>
+<body>
+    <div class="container">
+        <div class="judul">
+            <h1>Catatan Keuangan</h1>
+            <h3 id="waktu">data diperbaharui terakhir 00:00     </h3>
+        </div>
+
+        
+        <div class="grid-container">
+            <div class="Saldo">
+                <h5>Dana</h5>
+                <h2 id="saldo">Rp 0</h2>
+            </div>
+
+            <div class="Pengeluaran">
+                <h5>Total pengeluaran</h5>
+                <h2 id="totalkeluar">Rp 0</h2>
+            </div>
+
+            <div class="Terbesar">
+                <h5>Pengeluaran Terbesar</h5>
+                <h2 id="terbesar">Rp 0</h2>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="input-container">
+                <h3 id="judul-input">Tambah Transaksi</h3>
+
+                <label>Keterangan</label>
+                <input type="text" placeholder="keterangan contoh:jajan" id="nama"> 
+                <label>Jumlah (RP)</label>
+                <input type="number" id="jumlah" placeholder="jumlah dalam rupiah">
+                <label>Tipe</label>
+                <select name="" id="tipe"> 
+                    <option value="pemasukan">pemasukan</option>
+                    <option value="pengeluaran">pengeluaran</option>
+                </select> 
+                <label>Tanggal</label>
+                <input type="date" id="tanggal"> 
+                <button id="tambah" onclick="tambah()">Tambah</button>
+                <button id="cancel" onclick="cancel()" style="display: none;">batal</button>
+            </div>
+
+            <div class="table-container">
+                <h3>Riwayat Transaksi</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>id</th>
+                            <th>nama</th>
+                            <th>tipe</th>
+                            <th>jumlah</th>
+                            <th>tanggal</th>
+                            <th>aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="output"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="js/app.js"></script>
+</body>
+</html>
